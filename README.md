@@ -1,2 +1,2 @@
-# Custom-Keyboard-Block
-Computer program that blocks a specific keyboard
+This project is NOT open source.
+Redistribution is strictly prohibited.
